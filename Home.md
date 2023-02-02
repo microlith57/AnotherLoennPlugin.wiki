@@ -40,8 +40,8 @@ Adds keybinds to snap selected objects to the tile grid, and to view that grid.
 - **`hotkey_snapUp`**: snap the selected items upwards; `"ctrl + shift + up"` by default
 - **`hotkey_snapDown`**: snap the selected items downwards; `"ctrl + shift + down"` by default
 - **`hotkey_snapNeutral`**: snap the selected items to the nearest grid intersection; `"shift + s"` by default
-- **`snapping_mode`**:
-  - `"individual"`: default; snaps each item individually, like in Ahorn
+- **`snapping_mode`**: `"individual"` by default; options are:
+  - `"individual"`: snaps each item individually, like in Ahorn
   - `"first"`: snaps first item's position to grid; moves others by same amount
   - `"centroid"`: snaps selection's centre of mass to grid
 - **`hotkey_toggle_grid`**: toggle the grid display; `"ctrl + shift + g"` by default
