@@ -33,6 +33,8 @@ Disables the 40×23 minimum room size when resizing rooms while a key is held.
 
 Adds keybinds to snap selected objects to the tile grid, and to view that grid.
 
+- **`grid_spacing_x`**: pixels between vertical grid lines; `8` by default
+- **`grid_spacing_y`**: pixels between horizontal grid lines; `8` by default
 - **`hotkey_snapLeft`**: snap the selected items leftwards; `"ctrl + shift + left"` by default
 - **`hotkey_snapRight`**: snap the selected items rightwards; `"ctrl + shift + right"` by default
 - **`hotkey_snapUp`**: snap the selected items upwards; `"ctrl + shift + up"` by default
