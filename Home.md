@@ -31,7 +31,7 @@ Disables the 40×23 minimum room size when resizing rooms while a key is held.
 
 #### `snap_to_grid`
 
-Adds keybinds to snap selected objects to the tile grid, and to view that grid.
+Adds keybinds to snap selected objects to a configurable grid (relative to the map origin), and to view that grid.
 
 - **`grid_spacing_x`**: pixels between vertical grid lines; `8` by default
 - **`grid_spacing_y`**: pixels between horizontal grid lines; `8` by default
