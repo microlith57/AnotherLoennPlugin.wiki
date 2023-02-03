@@ -3,6 +3,7 @@
 ## Configuration
 
 Configuration is stored at:
+
 - `%localappdata%\Loenn\Plugins\AnotherLoennPlugin\Settings.conf` (Windows)
 - `~/Library/Application Support/Lönn/Plugins/AnotherLoennPlugin/settings.conf` (Mac)
 - `~/.config/Lönn/Plugins/AnotherLoennPlugin/settings.conf` (Linux)
@@ -14,6 +15,17 @@ Each feature has an `_enable` toggle; some have additional configuration.
 #### `colorgrade_preview` (only if installed)
 
 Adds a menu option to preview the colorgrade set in the map metadata.
+
+#### `keyboard_pan`
+
+Allows panning the map using the keyboard.
+
+- **`hotkey_left`**: keybind to pan to the left; `"a"` by default
+- **`hotkey_right`**: keybind to pan to the left; `"d"` by default
+- **`hotkey_up`**: keybind to pan to the left; `"w"` by default
+- **`hotkey_down`**: keybind to pan to the left; `"s"` by default
+- **`speed`**: number of pixels on the screen to pan in each direction per second; `1024` by default,
+- **`time_after_each_keypress_to_allow_movement`**: number of seconds after each keypress happens in which holding a key results in a pan; a larger value means that typing in textboxes may result in accidental panning, while a smaller one can cause jerky movement at the start of a pan; `1` by default
 
 #### `parallax_filepicker`
 
