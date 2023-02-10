@@ -16,11 +16,17 @@ Each feature has an `_enable` toggle; some have additional configuration.
 
 Adds a menu option to preview the colorgrade set in the map metadata.
 
+#### `coords_view`
+
+Adds coordinate viewer panel, and displays cursors marking the coordinates (like Celeste's debug view).
+
+- **`hotkey`**: keybind to toggle the panel and cursors; ``"`"`` by default
+- **`cursor_length`**: length of the cursor lines; `6` pixels by default
+
 #### `keyboard_pan`
 
 Allows panning the map using the keyboard.
 
-- **`hotkey_left`**: keybind to pan to the left; `"a"` by default
 - **`hotkey_right`**: keybind to pan to the left; `"d"` by default
 - **`hotkey_up`**: keybind to pan to the left; `"w"` by default
 - **`hotkey_down`**: keybind to pan to the left; `"s"` by default
