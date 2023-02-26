@@ -6,7 +6,7 @@ Configuration is stored at:
 
 - `%localappdata%\Loenn\Plugins\AnotherLoennPlugin\Settings.conf` (Windows)
 - `~/Library/Application Support/Lönn/Plugins/AnotherLoennPlugin/settings.conf` (Mac)
-- `~/.config/Lönn/Plugins/AnotherLoennPlugin/settings.conf` (Linux)
+- `$XDG_CONFIG_HOME/Lönn/Plugins/AnotherLoennPlugin/settings.conf` or `~/.config/Lönn/Plugins/AnotherLoennPlugin/settings.conf` (Linux)
 
 ### Features
 
