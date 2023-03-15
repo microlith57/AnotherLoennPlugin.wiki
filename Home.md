@@ -64,6 +64,14 @@ Adds keybinds to snap selected objects to a configurable grid (relative to the m
   - `"centroid"`: snaps selection's centre of mass to grid
 - **`hotkey_toggle_grid`**: toggle the grid display; `"ctrl + shift + g"` by default
 
+#### `spike_rotate_flip`
+
+Allows using the Lönn rotation/flipping keybinds on vanilla spike entities.
+
+- **`rotation_pivot`**: `"centroid"` by default; options are:
+  - `"centroid"`: rotate around the centre of the spike entity
+  - `"position"`: rotate around the position of the spike entity, which is the top-left corner
+
 #### `styleground_preview`
 
 Adds menu options to preview the parallax stylegrounds in the selected room.
